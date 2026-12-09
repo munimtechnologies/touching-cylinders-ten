@@ -1,0 +1,14 @@
+{
+ "name": "cyl10-search-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261208T235136Z-near-misses/compete/cyl10",
+ "image": "python:3.12",
+ "setup": ["pip install -r requirements.txt"],
+ "run": ["python -m unittest -v test_cylsearch", "python cylsearch.py --out-dir /out --workers 4"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "cyl10",
+ "cpu": 4,
+ "memory_gb": 2,
+ "timeout_minutes": 300
+}
