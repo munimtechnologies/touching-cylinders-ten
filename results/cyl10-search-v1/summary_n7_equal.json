@@ -1,0 +1,19 @@
+{
+ "case": "n7_equal",
+ "n": 7,
+ "equal_radii": true,
+ "role": "positive control",
+ "unknowns_mod_similarity": 22,
+ "equations": 21,
+ "starts_planned": 2000,
+ "starts_done": 1,
+ "starts_errored": 0,
+ "starts_nondegenerate": 0,
+ "solutions_found": 0,
+ "solution_rate": 0.0,
+ "nondegenerate_max_abs_residual_quantiles": {},
+ "finished_all_starts": false,
+ "seconds": 780.1,
+ "budget_seconds": 600,
+ "best": []
+}

@@ -8,16 +8,24 @@ radii, that touch pairwise?  Frozen plan: PREREGISTRATION.md.
 
 A cylinder is a line (point p, direction u) and a radius r.  Two cylinders
 with non-parallel axes touch when dist(axis_i, axis_j) = r_i + r_j.
-"""
-import argparse
-import json
-import math
-import os
-import time
-from multiprocessing import Pool
 
-import numpy as np
-from scipy.optimize import least_squares
+v2 (2026-12-09): BLAS thread limits set before NumPy is imported, pool
+chunksize 1, progress lines.  Method, constants and verdict rule unchanged
+(see GRADING-2026-12-09-cyl10-search-v1.md).
+"""
+import os
+
+for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
+
+import argparse  # noqa: E402
+import json  # noqa: E402
+import math  # noqa: E402
+import time  # noqa: E402
+from multiprocessing import Pool  # noqa: E402
+
+import numpy as np  # noqa: E402
+from scipy.optimize import least_squares  # noqa: E402
 
 # ---- frozen constants (PREREGISTRATION.md, section 3) ----
 P_BOX = 100.0          # |coordinate of p| <= P_BOX during optimisation
@@ -176,9 +184,11 @@ def run_case(name, workers, out_dir, scale):
     rows = []
     finished = True
     with Pool(workers) as pool:
-        it = pool.imap_unordered(solve_one, ((name, k) for k in range(starts)), chunksize=4)
+        it = pool.imap_unordered(solve_one, ((name, k) for k in range(starts)), chunksize=1)
         for row in it:
             rows.append(row)
+            if len(rows) % 500 == 0:
+                print("  %s %d starts %.0f s" % (name, len(rows), time.time() - t0), flush=True)
             if time.time() - t0 > budget:
                 finished = False
                 pool.terminate()

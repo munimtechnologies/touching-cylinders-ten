@@ -1,0 +1,63 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "cyl10-search-v1",
+ "id": "7fe4cc619470",
+ "field": "near-misses",
+ "run": "20261208T235136Z-near-misses",
+ "kind": "compete",
+ "status": "timeout",
+ "reason": "killed after 300 minutes",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-09T12:13:06.530469+00:00",
+ "finished_at": "2026-12-09T17:33:26.269441+00:00",
+ "duration_seconds": 19219,
+ "limits": {
+  "cpu": 4.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 300.0
+ },
+ "peak_memory_gb": 0.08,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 10
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_cylsearch",
+   "exit": 0,
+   "seconds": 52
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python cylsearch.py --out-dir /out --workers 4",
+   "exit": "interrupted",
+   "seconds": null
+  }
+ ],
+ "out_files": [
+  "starts_n7_equal.json",
+  "starts_n8_equal.json",
+  "starts_n9_free.json",
+  "summary_n7_equal.json",
+  "summary_n8_equal.json",
+  "summary_n9_free.json"
+ ],
+ "out_files_total": 6,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] n7_equal starts 1 solutions 0 min residual None seconds 780.1\nn9_free starts 1 solutions 0 min residual None seconds 1775.9\nn8_equal starts 33 solutions 0 min residual 0.5017298095785832 seconds 3097.2\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261208T235136Z-near-misses\\compete\\cyl10)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-cyl10, kept for later jobs)"
+ },
+ "note": ""
+}

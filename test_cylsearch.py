@@ -64,6 +64,11 @@ class TestGeometry(unittest.TestCase):
 
 
 class TestSolver(unittest.TestCase):
+    def test_thread_limits_are_set(self):
+        import os
+        self.assertEqual(os.environ.get("OPENBLAS_NUM_THREADS"), "1")
+        self.assertEqual(os.environ.get("OMP_NUM_THREADS"), "1")
+
     def test_starts_are_reproducible(self):
         a = cs.solve_one(("n7_equal", 3))
         b = cs.solve_one(("n7_equal", 3))
@@ -110,6 +115,10 @@ class TestVerdict(unittest.TestCase):
         self.assertEqual(v["verdict"], "SEARCH_UNVALIDATED")
         v = cs.verdict({"n7_equal": self.s(2000, 5), "n9_free": self.s(6000, 50),
                         "n8_equal": self.s(20000, 0), "n10_free": self.s(900, 0)})
+        self.assertEqual(v["verdict"], "SEARCH_UNVALIDATED")
+        # the v1 outcome: too few starts everywhere, nothing found
+        v = cs.verdict({"n7_equal": self.s(1, 0), "n9_free": self.s(1, 0),
+                        "n8_equal": self.s(33, 0), "n10_free": self.s(0, 0)})
         self.assertEqual(v["verdict"], "SEARCH_UNVALIDATED")
 
     def test_candidate(self):

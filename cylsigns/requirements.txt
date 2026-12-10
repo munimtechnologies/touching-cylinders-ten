@@ -1,0 +1,2 @@
+python-sat>=1.8
+mpmath>=1.3

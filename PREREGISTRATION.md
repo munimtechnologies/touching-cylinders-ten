@@ -99,3 +99,13 @@ Whatever the verdict: take the four ten-point sign classes from the authors' ver
 (github.com/maticivan/cyl7), record which nine-point classes real nine-cylinder families
 realise, and test whether any ten-point class restricts only to realised nine-point
 classes. That is the route to a proof either way.
+
+## 9. Run history
+
+- **v1 (2026-12-09, Blade):** SEARCH_UNVALIDATED. Killed at its 300-minute limit after 1, 1
+  and 33 starts in the first three cases; `n10_free` never ran. Cause: BLAS thread
+  oversubscription in the worker pool (about 160 times slower than single-process). See
+  `GRADING-2026-12-09-cyl10-search-v1.md`.
+- **v2 (filed 2026-12-09):** thread limits set to 1 before NumPy is imported, pool chunksize
+  1, progress lines. No change to the method, constants, cases, start counts, budgets or
+  verdict rule above.

@@ -1,0 +1,19 @@
+{
+ "case": "n9_free",
+ "n": 9,
+ "equal_radii": false,
+ "role": "positive control",
+ "unknowns_mod_similarity": 38,
+ "equations": 36,
+ "starts_planned": 6000,
+ "starts_done": 1,
+ "starts_errored": 0,
+ "starts_nondegenerate": 0,
+ "solutions_found": 0,
+ "solution_rate": 0.0,
+ "nondegenerate_max_abs_residual_quantiles": {},
+ "finished_all_starts": false,
+ "seconds": 1775.9,
+ "budget_seconds": 1500,
+ "best": []
+}

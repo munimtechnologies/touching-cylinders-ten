@@ -1,0 +1,15 @@
+{
+ "name": "cyl10-signs-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261209T200537Z-near-misses/compete/cylsigns",
+ "image": "python:3.12",
+ "setup": ["pip install -r requirements.txt"],
+ "run": ["python -m unittest -v test_cylsigns", "python cylsigns.py --out-dir /out --data-dir /data"],
+ "network": true,
+ "data_urls": ["https://gist.githubusercontent.com/jblack874/cc3e646a448bcfff737a5f25acc20855/raw"],
+ "data_key": "cyl9-center",
+ "host": "blade",
+ "cpu": 2,
+ "memory_gb": 5,
+ "timeout_minutes": 420
+}
