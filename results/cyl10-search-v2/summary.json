@@ -1,0 +1,66 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "cyl10-search-v2",
+ "id": "520f72791fe0",
+ "field": "near-misses",
+ "run": "20261209T200537Z-near-misses",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-10T02:43:38.356215+00:00",
+ "finished_at": "2026-12-10T06:05:53.992246+00:00",
+ "duration_seconds": 12135,
+ "limits": {
+  "cpu": 4.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 300.0
+ },
+ "peak_memory_gb": 0.12,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 11
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_cylsearch",
+   "exit": 0,
+   "seconds": 19
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python cylsearch.py --out-dir /out --workers 4",
+   "exit": 0,
+   "seconds": 11703
+  }
+ ],
+ "out_files": [
+  "results.json",
+  "starts_n10_free.json",
+  "starts_n7_equal.json",
+  "starts_n8_equal.json",
+  "starts_n9_free.json",
+  "summary_n10_free.json",
+  "summary_n7_equal.json",
+  "summary_n8_equal.json",
+  "summary_n9_free.json"
+ ],
+ "out_files_total": 9,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] ee 1500 starts 974 s\n  n9_free 2000 starts 1249 s\nn9_free starts 2495 solutions 1 min residual 2.192690473634684e-15 seconds 1500.3\n  n8_equal 500 starts 194 s\n  n8_equal 1000 starts 388 s\n  n8_equal 1500 starts 600 s\n  n8_equal 2000 starts 797 s\n  n8_equal 2500 starts 993 s\n  n8_equal 3000 starts 1191 s\n  n8_equal 3500 starts 1387 s\n  n8_equal 4000 starts 1582 s\n  n8_equal 4500 starts 1775 s\n  n8_equal 5000 starts 1969 s\n  n8_equal 5500 starts 2166 s\n  n8_equal 6000 starts 2364 s\nn8_equal starts 6088 solutions 0 min residual 0.06147222318466561 seconds 2400.3\n  n10_free 500 starts 314 s\n  n10_free 1000 starts 632 s\n  n10_free 1500 starts 1032 s\n  n10_free 2000 starts 1430 s\n  n10_free 2500 starts 1822 s\n  n10_free 3000 starts 2287 s\n  n10_free 3500 starts 2753 s\n  n10_free 4000 starts 3189 s\n  n10_free 4500 starts 3592 s\n  n10_free 5000 starts 3983 s\n  n10_free 5500 starts 4405 s\n  n10_free 6000 starts 4863 s\n  n10_free 6500 starts 5303 s\n  n10_free 7000 starts 5781 s\n  n10_free 7500 starts 6184 s\n  n10_free 8000 starts 6535 s\n  n10_free 8500 starts 6915 s\nn10_free starts 8874 solutions 0 min residual 0.00029671559034562256 seconds 7200.6\nVERDICT SEARCH_UNVALIDATED validated False\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261209T200537Z-near-misses\\compete\\cyl10)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-cyl10, kept for later jobs)"
+ },
+ "note": ""
+}

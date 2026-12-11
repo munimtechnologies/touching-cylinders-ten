@@ -1,0 +1,55 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting numpy>=1.26 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy>=1.11 (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 30.8 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 47.1 MB/s eta 0:00:00
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.5.5 scipy-1.18.1
+
+===== run-01-python: python -m unittest -v test_cylsearch
+
+===== run-02-python: python cylsearch.py --out-dir /out --workers 4
+  n7_equal 500 starts 252 s
+  n7_equal 1000 starts 491 s
+n7_equal starts 1222 solutions 3 min residual 8.881784197001252e-16 seconds 600.8
+  n9_free 500 starts 364 s
+  n9_free 1000 starts 691 s
+  n9_free 1500 starts 974 s
+  n9_free 2000 starts 1249 s
+n9_free starts 2495 solutions 1 min residual 2.192690473634684e-15 seconds 1500.3
+  n8_equal 500 starts 194 s
+  n8_equal 1000 starts 388 s
+  n8_equal 1500 starts 600 s
+  n8_equal 2000 starts 797 s
+  n8_equal 2500 starts 993 s
+  n8_equal 3000 starts 1191 s
+  n8_equal 3500 starts 1387 s
+  n8_equal 4000 starts 1582 s
+  n8_equal 4500 starts 1775 s
+  n8_equal 5000 starts 1969 s
+  n8_equal 5500 starts 2166 s
+  n8_equal 6000 starts 2364 s
+n8_equal starts 6088 solutions 0 min residual 0.06147222318466561 seconds 2400.3
+  n10_free 500 starts 314 s
+  n10_free 1000 starts 632 s
+  n10_free 1500 starts 1032 s
+  n10_free 2000 starts 1430 s
+  n10_free 2500 starts 1822 s
+  n10_free 3000 starts 2287 s
+  n10_free 3500 starts 2753 s
+  n10_free 4000 starts 3189 s
+  n10_free 4500 starts 3592 s
+  n10_free 5000 starts 3983 s
+  n10_free 5500 starts 4405 s
+  n10_free 6000 starts 4863 s
+  n10_free 6500 starts 5303 s
+  n10_free 7000 starts 5781 s
+  n10_free 7500 starts 6184 s
+  n10_free 8000 starts 6535 s
+  n10_free 8500 starts 6915 s
+n10_free starts 8874 solutions 0 min residual 0.00029671559034562256 seconds 7200.6
+VERDICT SEARCH_UNVALIDATED validated False
