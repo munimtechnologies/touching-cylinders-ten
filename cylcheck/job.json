@@ -1,0 +1,14 @@
+{
+ "name": "cyl10-check-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261212T002053Z-near-misses/compete/cylcheck",
+ "image": "python:3.12",
+ "setup": ["pip install -r requirements.txt", "bash build_tools.sh /tmp/mv2tools"],
+ "run": ["python -m unittest -v test_cylcheck", "python cylcheck.py --out-dir /out --data-dir /data --tools /tmp/mv2tools"],
+ "network": true,
+ "data_urls": ["https://gist.githubusercontent.com/jblack874/cc3e646a448bcfff737a5f25acc20855/raw"],
+ "data_key": "cyl9-center",
+ "cpu": 2,
+ "memory_gb": 3,
+ "timeout_minutes": 840
+}
