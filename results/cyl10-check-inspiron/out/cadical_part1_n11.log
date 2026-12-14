@@ -1,0 +1,60 @@
+c conflicts:                     3498765     1028.68 per second               
+c congruence_rounds:                  16   218672.81     interval             
+c decisions:                     6660090     1958.16 per second               
+c decompositions:                    147    23801.12     interval             
+c deduplications:                    441     7933.71     interval             
+c eager_subsumed:                 374271       96.48 %   subsumed             
+c eliminated:                       9270       91.60 %   vars                 
+c eliminations:                        9   388751.67     interval             
+c inprobingphases:                   147    23801.12     interval             
+c otfs_strengthened:                9436        0.27 %   conflicts            
+c otfs_subsumed:                     173        0.00 %   conflicts            
+c probed:                              1        0.01 %   vars                 
+c propagations:                202729182        0.06 M   per second           
+c recomputed_tiers:                   68    51452.43     interval             
+c reduced:                       2884454       83.62 %   learned_clauses      
+c reductions:                        151    23170.63     interval             
+c rephased:                           83    42153.80     interval             
+c restart:                        103792       33.71     interval             
+c reused:                          71738        0.69 per restart              
+c searches:                            1
+c shrunken:                     18467554       13.90 %   learned_literals     
+c shrunken_minimize:            10144598        7.64 %   learned_literals     
+c stable_phases_total:                21   166607.86     interval             
+c strengthened:                    39764        1.11 %   clauses              
+c subsumed:                       387922       10.79 %   clauses              
+c sweepings:                          16   218672.81     interval             
+c ternary:                           108    32395.97     interval             
+c ticks:                     17423260367        5.12 M   per second           
+c transitive_rounds:                 155    22572.68     interval             
+c variables_original:              10120      100.00 %   vars                 
+c vars:                            10120
+c vivifications:                     130    26913.58     interval             
+c vivified:                        49849        1.39 %   clauses              
+c walk:                               26   134567.88     interval             
+c weakened:                        35760        0.99 %   clauses              
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 3 used 1423193 clauses 21.29% accumulated 58.14% tier1
+c focused glue 4 used 643352 clauses 9.626% accumulated 67.77%
+c focused glue 5 used 274844 clauses 4.112% accumulated 71.88% tier2
+c 
+c stable glue 4 used 1050010 clauses 9.563% accumulated 53.09% tier1
+c stable glue 5 used 719354 clauses 6.551% accumulated 59.64%
+c stable glue 6-10 used 2025279 clauses 18.44% accumulated 78.08%
+c stable glue 11 used 225013 clauses 2.049% accumulated 80.13%
+c stable glue 12 used 194948 clauses 1.775% accumulated 81.91% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:      3401.47    seconds
+c total real time since initialization:         7200.02    seconds
+c maximum resident set size of process:           78.78    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 0

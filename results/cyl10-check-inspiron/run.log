@@ -1,0 +1,10 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/cylcheck/venv, got /home/sheehan/mv2-near-misses/cylcheck/repo/cylcheck/../../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/cylcheck/venv, got /home/sheehan/mv2-near-misses/cylcheck/repo/cylcheck/../../venv
+tools {"cadical": "/home/sheehan/mv2-near-misses/cylcheck/tools/cadical-bin", "drat_trim": "/home/sheehan/mv2-near-misses/cylcheck/tools/drat-trim-bin", "cadical-commit.txt": "e4d9bd93af444c6575a908a24da2c4130cb2a1c7 2026-11-20T16:05:24+01:00", "drat-commit.txt": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985 2024-11-25T10:20:26-05:00"}
+geometry {"seed": 20261212, "n5_found": 185, "n5_tries": 2530, "n6_found": 0, "n6_tries": 53, "violations": 0, "max_kernel_residual": 5.652219992886506e-16, "max_identity_residual": 3.131879807446604e-14, "kappa_mismatches": 0, "max_touch_residual": 1.7732203743667084e-13, "radius_ratio_max": 48.025721673608636, "teeth_n5": {"samples": 2000, "P1": 2000, "P1_P2": 365, "P1_P2_notP3star": 0}, "teeth_n6": {"samples": 2000, "P1": 2000, "P1_P2": 23, "P1_P2_notP3star": 0}, "seconds": 1322.5}
+nine {"ok": true, "props": {"P1": true, "P2": true, "P3star": true}, "max_abs_touch_residual": "2.6612e-110", "min_abs_Kl_unit": "0.97513", "min_abs_det_unit": "0.082674"}
+part1_n10 SAT vars 6465 clauses 40749 solve_s 6.6 check {"P1": true, "P2": true, "P3star": true}
+p3star_n9 SAT vars 683040 clauses 1933226 solve_s 97.4 check {"P1": true, "P2": true, "P3star": true}
+part1_n11 TIMEOUT vars 10120 clauses 69310 solve_s 7200.1 check null
+p3star_n10 SAT vars 1939305 clauses 5416959 solve_s 4443.3 check {"P1": true, "P2": true, "P3star": true}
+VERDICT CHECK_UNVALIDATED validated False

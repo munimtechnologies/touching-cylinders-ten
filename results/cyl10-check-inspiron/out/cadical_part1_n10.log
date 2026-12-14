@@ -1,0 +1,60 @@
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c backbone_phases:                     4     1310.75     interval             
+c clauses:                         45823
+c collections:                         6      873.83     interval             
+c conflicts:                        5243     1750.57 per second               
+c congruence_rounds:                   1     5243.00     interval             
+c decisions:                       40609    13558.80 per second               
+c decompositions:                      2     2621.50     interval             
+c deduplications:                      6      873.83     interval             
+c eager_subsumed:                     55      100.00 %   subsumed             
+c extensions:                          1      100.00 %   searches             
+c inprobingphases:                     2     2621.50     interval             
+c otfs_strengthened:                  21        0.40 %   conflicts            
+c probed:                              3        0.05 %   vars                 
+c propagations:                  2467970        0.82 M   per second           
+c recomputed_tiers:                    7      749.00     interval             
+c reduced:                          2491       49.01 %   learned_clauses      
+c reductions:                          6      873.83     interval             
+c rephased:                            2     2621.50     interval             
+c restart:                           483       10.86     interval             
+c reused:                            143        0.30 per restart              
+c searches:                            1
+c shrunken:                        11647       10.25 %   learned_literals     
+c shrunken_minimize:                8876        7.81 %   learned_literals     
+c stable_phases_total:                 2     2621.50     interval             
+c strengthened:                       21        0.05 %   clauses              
+c subsumed:                           55        0.12 %   clauses              
+c sweepings:                           1     5243.00     interval             
+c ticks:                        14313997        4.78 M   per second           
+c transitive_rounds:                   2     2621.50     interval             
+c variables_original:               6465      100.00 %   vars                 
+c vars:                             6465
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 2 used 1301 clauses 24.91% accumulated 53.30% tier1
+c focused glue 3 used 682 clauses 13.06% accumulated 66.36%
+c focused glue 4 used 527 clauses 10.09% accumulated 76.46%
+c focused glue 5 used 220 clauses 4.213% accumulated 80.67%
+c focused glue 6 used 141 clauses 2.700% accumulated 83.37% tier2
+c 
+c stable glue 3 used 804 clauses 14.95% accumulated 57.45% tier1
+c stable glue 4 used 275 clauses 5.115% accumulated 62.57%
+c stable glue 5-7 used 482 clauses 8.965% accumulated 71.54%
+c stable glue 8 used 153 clauses 2.845% accumulated 74.38%
+c stable glue 9 used 131 clauses 2.436% accumulated 76.82% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         3.16    seconds
+c total real time since initialization:            6.56    seconds
+c maximum resident set size of process:           58.94    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 10

@@ -1,0 +1,60 @@
+c     0.0e+00    0.00%  0.0e+00         6.62   18.10% parse               
+c     8.9e+06   13.21%  5.2e+06         1.71    4.69% lucky               
+c     0.0e+00    0.00%  0.0e+00         0.00    0.00% simplify            
+c   ====================================================================
+c     6.8e+07  100.00%  1.8e+06        36.56   83.21% solve               
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c clauses:                       1934601
+c collections:                         2      720.50     interval             
+c conflicts:                        1441       39.41 per second               
+c decisions:                      273232     7472.58 per second               
+c eager_subsumed:                      9      100.00 %   subsumed             
+c extensions:                          1      100.00 %   searches             
+c otfs_strengthened:                  18        1.25 %   conflicts            
+c propagations:                 17115612        0.47 M   per second           
+c reduced:                           597       43.17 %   learned_clauses      
+c reductions:                          2      720.50     interval             
+c rephased:                            1     1441.00     interval             
+c restart:                             9      160.11     interval             
+c reused:                              1        0.11 per restart              
+c searches:                            1
+c shrunken:                        24657       61.53 %   learned_literals     
+c shrunken_minimize:                 793        1.98 %   learned_literals     
+c stable_phases_total:                 4      360.25     interval             
+c strengthened:                       18        0.00 %   clauses              
+c subsumed:                            9        0.00 %   clauses              
+c ticks:                        67521992        1.85 M   per second           
+c variables_original:             683040      100.00 %   vars                 
+c vars:                           683040
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 2 used 30 clauses 16.75% accumulated 24.58% tier1
+c focused glue 3 used 33 clauses 18.43% accumulated 43.01%
+c focused glue 4 used 22 clauses 12.29% accumulated 55.30%
+c focused glue 5 used 20 clauses 11.17% accumulated 66.48%
+c focused glue 6 used 8 clauses 4.469% accumulated 70.94% tier2
+c 
+c stable glue 8 used 14 clauses 5.982% accumulated 54.70% tier1
+c stable glue 9 used 7 clauses 2.991% accumulated 57.69%
+c stable glue 10-14 used 53 clauses 22.64% accumulated 80.34%
+c stable glue 15 used 6 clauses 2.564% accumulated 82.90%
+c stable glue 16 used 15 clauses 6.410% accumulated 89.31% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:        43.94    seconds
+c total real time since initialization:           94.75    seconds
+c maximum resident set size of process:          461.74    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 10

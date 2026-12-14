@@ -1,0 +1,209 @@
+{
+ "verdict": "UNVALIDATED",
+ "validated": false,
+ "gates": {
+  "nine_config_touches": true,
+  "nine_config_signs_clear": true,
+  "nine_config_P1_P2": true,
+  "nine_config_P3star": true,
+  "part1_n10_sat": true,
+  "part1_n11_unsat": false,
+  "p3star_n9_sat": true
+ },
+ "p3prime_alone_excludes_ten": false,
+ "note": "TEN_EXCLUDED_BY_P3STAR_CANDIDATE is not a claim that ten cylinders cannot touch; it is a candidate theorem whose encoding and the derivation of P3* must be checked independently (DRAT proof saved when available).",
+ "instances": {
+  "part1_n10": {
+   "status": "SAT",
+   "n": 10,
+   "props": [
+    "P1",
+    "P2"
+   ],
+   "role": "control: paper Part 1 says SAT",
+   "vars": 165,
+   "clauses": 87369,
+   "build_seconds": 11.7,
+   "solve_seconds": 1.6,
+   "time_limit": 1800.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": false,
+    "P3prime": true,
+    "P3star": true
+   }
+  },
+  "part1_n11": {
+   "status": "TIMEOUT",
+   "n": 11,
+   "props": [
+    "P1",
+    "P2"
+   ],
+   "role": "control: paper Part 1 says UNSAT",
+   "vars": 220,
+   "clauses": 142570,
+   "build_seconds": 18.2,
+   "solve_seconds": 3605.2,
+   "time_limit": 3600.0
+  },
+  "p3prime_n9": {
+   "status": "SAT",
+   "n": 9,
+   "props": [
+    "P1",
+    "P2",
+    "P3p"
+   ],
+   "role": "control: nine exist, must be SAT",
+   "vars": 41700,
+   "clauses": 254528,
+   "build_seconds": 21.7,
+   "solve_seconds": 3.0,
+   "time_limit": 1800.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": false,
+    "P3prime": true,
+    "P3star": true
+   }
+  },
+  "p3star_n9": {
+   "status": "SAT",
+   "n": 9,
+   "props": [
+    "P1",
+    "P2",
+    "P3s"
+   ],
+   "role": "control: nine exist, must be SAT",
+   "vars": 260976,
+   "clauses": 1373066,
+   "build_seconds": 102.4,
+   "solve_seconds": 16.7,
+   "time_limit": 1800.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": false,
+    "P3prime": true,
+    "P3star": true
+   }
+  },
+  "p3prime_n10": {
+   "status": "SAT",
+   "n": 10,
+   "props": [
+    "P1",
+    "P2",
+    "P3p"
+   ],
+   "role": "test (5-set version)",
+   "vars": 83325,
+   "clauses": 495609,
+   "build_seconds": 43.3,
+   "solve_seconds": 18.0,
+   "time_limit": 3600.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": false,
+    "P3prime": true,
+    "P3star": true
+   }
+  },
+  "p3star_n10": {
+   "status": "SAT",
+   "n": 10,
+   "props": [
+    "P1",
+    "P2",
+    "P3s"
+   ],
+   "role": "TEST",
+   "vars": 727155,
+   "clauses": 3788799,
+   "build_seconds": 284.8,
+   "solve_seconds": 223.0,
+   "time_limit": 5400.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": false,
+    "P3prime": true,
+    "P3star": true
+   }
+  },
+  "part2_n7": {
+   "status": "SAT",
+   "n": 7,
+   "props": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "role": "secondary: paper Part 2 says SAT",
+   "vars": 8246,
+   "clauses": 213226,
+   "build_seconds": 44.6,
+   "solve_seconds": 2.7,
+   "time_limit": 900.0,
+   "model_check": {
+    "P1": true,
+    "P2": true,
+    "P3_paper_equal_radii": true,
+    "P3prime": true,
+    "P3star": true,
+    "P4_paper_equal_radii": true
+   }
+  },
+  "part2_n8": {
+   "status": "TIMEOUT",
+   "n": 8,
+   "props": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "role": "secondary: paper Part 2 says UNSAT",
+   "vars": 21784,
+   "clauses": 560007,
+   "build_seconds": 98.9,
+   "solve_seconds": 1938.6,
+   "time_limit": 1800.0
+  }
+ },
+ "nine_config": {
+  "margins": {
+   "n": 9,
+   "max_abs_touch_residual": "1.114e-119",
+   "min_abs_Kl_normalised": "0.97513",
+   "min_abs_det_u": "0.082674",
+   "min_sin_angle": "0.45454",
+   "radii": [
+    "1.0",
+    "0.7178",
+    "1.8436431",
+    "0.85109337",
+    "0.68941394",
+    "2.1130845",
+    "6.4364575",
+    "2.5413545",
+    "6.1257513"
+   ],
+   "digits": 150
+  },
+  "properties": {
+   "P1": true,
+   "P2": true,
+   "P3_paper_equal_radii": false,
+   "P3prime": true,
+   "P3star": true,
+   "P4_paper_equal_radii": false
+  }
+ }
+}

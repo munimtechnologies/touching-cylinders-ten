@@ -1,0 +1,18 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/cylcheck/venv, got /home/sheehan/mv2-near-misses/cylcheck/repo/cylcheck/../../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/cylcheck/venv, got /home/sheehan/mv2-near-misses/cylcheck/repo/cylcheck/../../venv
+test_gauge_and_counts (test_cylcheck.TestEncoding.test_gauge_and_counts) ... ok
+test_n5 (test_cylcheck.TestEncoding.test_n5) ... ok
+test_n6 (test_cylcheck.TestEncoding.test_n6) ... ok
+test_five_cylinder_families (test_cylcheck.TestGeometry.test_five_cylinder_families) ... ok
+test_six_cylinder_families (test_cylcheck.TestGeometry.test_six_cylinder_families) ... skipped 'no six-cylinder family found in 120 s'
+test_kernel_formula_and_signs (test_cylcheck.TestKernel.test_kernel_formula_and_signs) ... ok
+test_plucker_holds_for_real_directions (test_cylcheck.TestKernel.test_plucker_holds_for_real_directions) ... ok
+test_exhaustive (test_cylcheck.TestP2Shape.test_exhaustive) ... ok
+test_invariance (test_cylcheck.TestReorientation.test_invariance) ... ok
+test_cadical_and_drat (test_cylcheck.TestTools.test_cadical_and_drat) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 277.557s
+
+OK (skipped=1)
+tests exit 0

@@ -1,0 +1,21 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/cylsigns/venv, got /home/sheehan/mv2-near-misses/cylsigns/repo/cylsigns/../../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/cylsigns/venv, got /home/sheehan/mv2-near-misses/cylsigns/repo/cylsigns/../../venv
+test_p2_shapes (test_cylsigns.TestBasics.test_p2_shapes) ... ok
+test_perm_sign_and_alternation (test_cylsigns.TestBasics.test_perm_sign_and_alternation) ... ok
+test_signs_from_three_touching_cylinders (test_cylsigns.TestBasics.test_signs_from_three_touching_cylinders) ... ok
+test_p1 (test_cylsigns.TestEncodingMatchesDirect.test_p1) ... ok
+test_p2 (test_cylsigns.TestEncodingMatchesDirect.test_p2) ... ok
+test_p3_paper (test_cylsigns.TestEncodingMatchesDirect.test_p3_paper) ... ok
+test_p3prime (test_cylsigns.TestEncodingMatchesDirect.test_p3prime) ... ok
+test_p3star_including_small_overlaps (test_cylsigns.TestEncodingMatchesDirect.test_p3star_including_small_overlaps) ... ok
+test_p4 (test_cylsigns.TestEncodingMatchesDirect.test_p4) ... ok
+test_p4_forbidden_pattern_is_rejected (test_cylsigns.TestEncodingMatchesDirect.test_p4_forbidden_pattern_is_rejected) ... ok
+test_models_satisfy_direct_checks (test_cylsigns.TestSolverModels.test_models_satisfy_direct_checks) ... ok
+test_p3_paper_implies_p3prime (test_cylsigns.TestSolverModels.test_p3_paper_implies_p3prime) ... ok
+test_rules (test_cylsigns.TestVerdict.test_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 64.915s
+
+OK
+tests exit 0

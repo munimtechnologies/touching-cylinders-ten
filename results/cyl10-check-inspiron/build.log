@@ -1,0 +1,13 @@
+Cloning into 'cadical'...
+Cloning into 'drat-trim'...
+total 2104
+drwxrwxr-x 4 sheehan sheehan    4096 Dec 11 21:50 .
+drwxrwxr-x 7 sheehan sheehan    4096 Dec 11 21:04 ..
+drwxrwxr-x 8 sheehan sheehan    4096 Dec 11 21:04 cadical
+-rwxrwxr-x 1 sheehan sheehan 2054960 Dec 11 21:50 cadical-bin
+-rw-rw-r-- 1 sheehan sheehan    9862 Dec 11 21:50 cadical-build.log
+-rw-rw-r-- 1 sheehan sheehan      67 Dec 11 21:50 cadical-commit.txt
+-rw-rw-r-- 1 sheehan sheehan     317 Dec 11 21:50 drat-build.log
+-rw-rw-r-- 1 sheehan sheehan      67 Dec 11 21:50 drat-commit.txt
+drwxrwxr-x 4 sheehan sheehan    4096 Dec 11 21:50 drat-trim
+-rwxrwxr-x 1 sheehan sheehan   55520 Dec 11 21:50 drat-trim-bin

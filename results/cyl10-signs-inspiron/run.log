@@ -1,0 +1,12 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/cylsigns/venv, got /home/sheehan/mv2-near-misses/cylsigns/repo/cylsigns/../../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/cylsigns/venv, got /home/sheehan/mv2-near-misses/cylsigns/repo/cylsigns/../../venv
+nine-config {"n": 9, "max_abs_touch_residual": "1.114e-119", "min_abs_Kl_normalised": "0.97513", "min_abs_det_u": "0.082674", "min_sin_angle": "0.45454", "radii": ["1.0", "0.7178", "1.8436431", "0.85109337", "0.68941394", "2.1130845", "6.4364575", "2.5413545", "6.1257513"], "digits": 150} {"P1": true, "P2": true, "P3_paper_equal_radii": false, "P3prime": true, "P3star": true, "P4_paper_equal_radii": false}
+part1_n10 SAT vars 165 clauses 87369 solve_s 1.6
+part1_n11 TIMEOUT vars 220 clauses 142570 solve_s 3605.2
+p3prime_n9 SAT vars 41700 clauses 254528 solve_s 3.0
+p3star_n9 SAT vars 260976 clauses 1373066 solve_s 16.7
+p3prime_n10 SAT vars 83325 clauses 495609 solve_s 18.0
+p3star_n10 SAT vars 727155 clauses 3788799 solve_s 223.0
+part2_n7 SAT vars 8246 clauses 213226 solve_s 2.7
+part2_n8 TIMEOUT vars 21784 clauses 560007 solve_s 1938.6
+VERDICT UNVALIDATED validated False
