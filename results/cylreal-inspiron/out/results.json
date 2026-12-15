@@ -1,0 +1,216 @@
+{
+ "gates": {
+  "G2_perturbed_nine": true,
+  "G3_nine_from_scratch": false
+ },
+ "controls": {
+  "perturbed_nine": {
+   "unperturbed": {
+    "max_rel_touch": 9.47067789306478e-16,
+    "rms_rel_touch": 3.2805280989273337e-16,
+    "min_sin": 0.45453885917478193,
+    "min_abs_det": 0.08267402125533879,
+    "r_ratio": 0.10711077283508981,
+    "chi_kept": true
+   },
+   "trials": 5,
+   "converged": 5,
+   "runs": [
+    {
+     "max_rel_touch": 1.2631908908125766e-15,
+     "rms_rel_touch": 3.874425379507785e-16,
+     "min_sin": 0.45527519802641736,
+     "min_abs_det": 0.08200029110071017,
+     "r_ratio": 0.1078357594978139,
+     "chi_kept": true
+    },
+    {
+     "max_rel_touch": 1.2598160696092783e-15,
+     "rms_rel_touch": 3.8774216643748267e-16,
+     "min_sin": 0.4570770870637262,
+     "min_abs_det": 0.07875267795487878,
+     "r_ratio": 0.10579135345687028,
+     "chi_kept": true
+    },
+    {
+     "max_rel_touch": 6.318371879252153e-16,
+     "rms_rel_touch": 3.8173496770481756e-16,
+     "min_sin": 0.4551246680122661,
+     "min_abs_det": 0.0823387967376365,
+     "r_ratio": 0.10761218139369046,
+     "chi_kept": true
+    },
+    {
+     "max_rel_touch": 6.318557333286909e-16,
+     "rms_rel_touch": 3.602612918568673e-16,
+     "min_sin": 0.45506699883340757,
+     "min_abs_det": 0.08241643696753426,
+     "r_ratio": 0.10754621498893895,
+     "chi_kept": true
+    },
+    {
+     "max_rel_touch": 6.326125272406436e-16,
+     "rms_rel_touch": 3.411410263316558e-16,
+     "min_sin": 0.4556241671328032,
+     "min_abs_det": 0.08232332458110875,
+     "r_ratio": 0.10793915428433641,
+     "chi_kept": true
+    }
+   ]
+  },
+  "nine_real_pattern": {
+   "name": "nine_real_pattern",
+   "n": 9,
+   "chi_tries": 8,
+   "chi_realized": 8,
+   "lines_lp_feasible": 8,
+   "lines_lp_infeasible": 0,
+   "lines_joint_rescued": 0,
+   "seeds": 8,
+   "candidates": 0,
+   "best": {
+    "max_rel_touch": 4.062913318885198e-06,
+    "rms_rel_touch": 1.4310342752593586e-06,
+    "min_sin": 0.0027186130233808597,
+    "min_abs_det": 5.694676211960873e-06,
+    "r_ratio": 0.0003068889574799385,
+    "chi_kept": true
+   },
+   "budget_s": 3600.0,
+   "elapsed_s": 3684.2,
+   "has_certificate": true,
+   "residual_quantiles": {
+    "0": 4.062913318885198e-06,
+    "10": 8.118462559175215e-06,
+    "50": 0.0008094992414683328,
+    "90": 0.9497707614154728
+   },
+   "outcome": "TOUCHING_NOT_FOUND"
+  }
+ },
+ "patterns": {
+  "p3star_n10": {
+   "name": "p3star_n10",
+   "n": 10,
+   "chi_tries": 46,
+   "chi_realized": 44,
+   "lines_lp_feasible": 44,
+   "lines_lp_infeasible": 0,
+   "lines_joint_rescued": 0,
+   "seeds": 44,
+   "candidates": 0,
+   "best": {
+    "max_rel_touch": 6.14330505691126e-05,
+    "rms_rel_touch": 2.4992725331193444e-05,
+    "min_sin": 2.2798574898451233e-05,
+    "min_abs_det": 1.7166221786060754e-13,
+    "r_ratio": 3.514329549759477e-06,
+    "chi_kept": false
+   },
+   "budget_s": 18000.0,
+   "elapsed_s": 18137.8,
+   "has_certificate": true,
+   "residual_quantiles": {
+    "0": 6.14330505691126e-05,
+    "10": 0.00013136445412312116,
+    "50": 0.008338629415625569,
+    "90": 0.833069423419438
+   },
+   "outcome": "TOUCHING_NOT_FOUND",
+   "role": "TEST"
+  },
+  "p3prime_n10": {
+   "name": "p3prime_n10",
+   "n": 10,
+   "chi_tries": 11,
+   "chi_realized": 10,
+   "lines_lp_feasible": 10,
+   "lines_lp_infeasible": 0,
+   "lines_joint_rescued": 0,
+   "seeds": 10,
+   "candidates": 0,
+   "best": {
+    "max_rel_touch": 0.0009175747732967773,
+    "rms_rel_touch": 0.00028237130252246537,
+    "min_sin": 5.881329239949031e-05,
+    "min_abs_det": 2.5291809534072358e-06,
+    "r_ratio": 4.301671857247814e-05,
+    "chi_kept": false
+   },
+   "budget_s": 3600.0,
+   "elapsed_s": 3609.9,
+   "has_certificate": true,
+   "residual_quantiles": {
+    "0": 0.0009175747732967773,
+    "10": 0.001847355697612501,
+    "50": 0.04836037473654341,
+    "90": 1.0172178804766112
+   },
+   "outcome": "TOUCHING_NOT_FOUND",
+   "role": "secondary"
+  },
+  "part1_n10": {
+   "name": "part1_n10",
+   "n": 10,
+   "chi_tries": 12,
+   "chi_realized": 11,
+   "lines_lp_feasible": 11,
+   "lines_lp_infeasible": 0,
+   "lines_joint_rescued": 0,
+   "seeds": 11,
+   "candidates": 0,
+   "best": {
+    "max_rel_touch": 3.303118104116895e-05,
+    "rms_rel_touch": 1.3099834846647755e-05,
+    "min_sin": 2.180062498586007e-05,
+    "min_abs_det": 6.365882891353272e-15,
+    "r_ratio": 3.816581094627761e-06,
+    "chi_kept": false
+   },
+   "budget_s": 3600.0,
+   "elapsed_s": 3845.6,
+   "has_certificate": true,
+   "residual_quantiles": {
+    "0": 3.303118104116895e-05,
+    "10": 6.775188125623276e-05,
+    "50": 0.007635054569361118,
+    "90": 0.14366529281823587
+   },
+   "outcome": "TOUCHING_NOT_FOUND",
+   "role": "secondary"
+  },
+  "p3star_n9": {
+   "name": "p3star_n9",
+   "n": 9,
+   "chi_tries": 6,
+   "chi_realized": 6,
+   "lines_lp_feasible": 6,
+   "lines_lp_infeasible": 0,
+   "lines_joint_rescued": 0,
+   "seeds": 6,
+   "candidates": 0,
+   "best": {
+    "max_rel_touch": 2.236953277627243e-05,
+    "rms_rel_touch": 8.28075073391423e-06,
+    "min_sin": 0.0007641390150458836,
+    "min_abs_det": 1.1211593240172818e-09,
+    "r_ratio": 3.922901420769617e-06,
+    "chi_kept": false
+   },
+   "budget_s": 1800.0,
+   "elapsed_s": 2088.6,
+   "has_certificate": true,
+   "residual_quantiles": {
+    "0": 2.236953277627243e-05,
+    "10": 0.0012037189302396935,
+    "50": 0.032764539170251517,
+    "90": 0.5996750963616228
+   },
+   "outcome": "TOUCHING_NOT_FOUND",
+   "role": "report only"
+  }
+ },
+ "verdict": "UNVALIDATED",
+ "validated": false,
+ "note": "Only TEN_CANDIDATE says anything positive, and it is a numerical candidate that needs high-precision refinement and an independent check. CHI_NOT_REALIZED / LINES_NOT_REALIZED / TOUCHING_NOT_FOUND are search failures, not proofs."
+}

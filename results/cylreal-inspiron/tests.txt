@@ -1,0 +1,14 @@
+test_real_nine_touches (test_cylreal.TestNine.test_real_nine_touches) ... ok
+test_exact_det_matches_float (test_cylreal.TestPatterns.test_exact_det_matches_float) ... ok
+test_roundtrip (test_cylreal.TestPatterns.test_roundtrip) ... ok
+test_realize_chi (test_cylreal.TestRungs.test_realize_chi) ... ok
+test_realize_lines_on_true_directions (test_cylreal.TestRungs.test_realize_lines_on_true_directions) ... ok
+test_residual_zero_on_three_touching (test_cylreal.TestRungs.test_residual_zero_on_three_touching) ... ok
+test_candidate_rule (test_cylreal.TestSearch.test_candidate_rule) ... ok
+test_search_finds_four (test_cylreal.TestSearch.test_search_finds_four) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 20.371s
+
+OK
+tests exit 0

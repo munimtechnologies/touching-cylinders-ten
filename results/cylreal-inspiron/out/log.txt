@@ -1,0 +1,8 @@
+[     35s] G2 True
+[   3720s] G3 False
+[  14401s] p3star_n10 seeds 25 best 6.143e-05 elapsed 10681s
+[  21857s] p3star_n10 TOUCHING_NOT_FOUND seeds 44 best 6.14330505691126e-05
+[  25467s] p3prime_n10 TOUCHING_NOT_FOUND seeds 10 best 0.0009175747732967773
+[  29313s] part1_n10 TOUCHING_NOT_FOUND seeds 11 best 3.303118104116895e-05
+[  31402s] p3star_n9 TOUCHING_NOT_FOUND seeds 6 best 2.236953277627243e-05
+[  31402s] VERDICT UNVALIDATED validated False
